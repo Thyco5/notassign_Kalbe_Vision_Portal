@@ -1,0 +1,403 @@
+==================================================
+TABLE: AlarmList
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+AlarmTag                       | varchar              | 50
+AlarmDescription               | varchar              | 50
+Area                           | varchar              | 50
+Process                        | varchar              | 50
+
+
+==================================================
+TABLE: EventList_Old
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+EventTag                       | varchar              | 50
+EventDescription               | varchar              | 50
+Area                           | varchar              | 50
+Process                        | varchar              | 50
+
+
+==================================================
+TABLE: Legend
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+Parameter                      | varchar              | 50
+Description                    | varchar              | 500
+Area                           | varchar              | 50
+
+
+==================================================
+TABLE: EventList
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+EventTag                       | varchar              | 200
+EventDescription               | varchar              | 500
+Area                           | varchar              | 50
+Process                        | varchar              | 50
+
+
+==================================================
+TABLE: Looping1
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+FT_FTL01A_M3H                  | float                | 15
+FT_FTL01A_MSec                 | float                | 15
+Level_PW_Tank1                 | float                | 15
+OG_01A_L01                     | float                | 15
+PT_L01A                        | float                | 15
+P_L01A                         | float                | 15
+Value_OG_01A                   | float                | 15
+OG_02A_L01                     | float                | 15
+UV_Monitoring_L01A             | float                | 15
+TOC_L01A                       | float                | 15
+CS_L01A                        | float                | 15
+PT_L01B                        | float                | 15
+P_L01B                         | float                | 15
+
+
+==================================================
+TABLE: Looping2
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+FT_FTL02A_M3H                  | float                | 15
+FT_FTL02A_MSec                 | float                | 15
+Level_PW_Tank2                 | float                | 15
+OG_01A_L02                     | float                | 15
+PT_L02A                        | float                | 15
+P_L02A                         | float                | 15
+Value_OG_02A                   | float                | 15
+OG_02A_L02                     | float                | 15
+UV_Monitoring_L02A             | float                | 15
+TOC_L02A                       | float                | 15
+CS_L02A                        | float                | 15
+PT_L02B                        | float                | 15
+P_L02B                         | float                | 15
+
+
+==================================================
+TABLE: PW1EDI
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+P_EDI01_PW1                    | float                | 15
+PTE01A_PW1                     | float                | 15
+PTE02A_PW1                     | float                | 15
+TOCG01A_PW1                    | float                | 15
+CSG01A_PW1                     | float                | 15
+PTE03A_PW1                     | float                | 15
+PTE04A_PW1                     | float                | 15
+CSE01A_PW1                     | float                | 15
+CSE02A_PW1                     | float                | 15
+FTE01A_PW1                     | float                | 15
+FTE02A_PW1                     | float                | 15
+
+
+==================================================
+TABLE: PW2EDI
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+P_EDI01_PW2                    | float                | 15
+PTE01A_PW2                     | float                | 15
+PTE02A_PW2                     | float                | 15
+TOCG01A_PW2                    | float                | 15
+CSG01A_PW2                     | float                | 15
+PTE03A_PW2                     | float                | 15
+PTE04A_PW2                     | float                | 15
+CSE01A_PW2                     | float                | 15
+CSE02A_PW2                     | float                | 15
+FTE01A_PW2                     | float                | 15
+FTE02A_PW2                     | float                | 15
+
+
+==================================================
+TABLE: PW1RAW
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+RW_P01_PW1                     | float                | 15
+RW_P02_PW1                     | float                | 15
+FT_FTG01_PW1                   | float                | 15
+
+
+==================================================
+TABLE: PW1RO
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+TT_R01A_PW1                    | float                | 15
+PT_R01A_PW1                    | float                | 15
+PH_R01A_PW1                    | float                | 15
+ORP_R01A_PW1                   | float                | 15
+CS_R01A_PW1                    | float                | 15
+PT_R02A_PW1                    | float                | 15
+ROP01_PW1                      | float                | 15
+PT_R03A_PW1                    | float                | 15
+CIP01_PW1                      | float                | 15
+PT_R04A_PW1                    | float                | 15
+FT_R02A_PW1                    | float                | 15
+Level_Break_Tank_PW1           | float                | 15
+FT_R01A_PW1                    | float                | 15
+CS_R02A_PW1                    | float                | 15
+
+
+==================================================
+TABLE: PW2RO
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+TT_R01A_PW2                    | float                | 15
+PT_R01A_PW2                    | float                | 15
+PH_R01A_PW2                    | float                | 15
+ORP_R01A_PW2                   | float                | 15
+CS_R01A_PW2                    | float                | 15
+PT_R02A_PW2                    | float                | 15
+ROP01_PW2                      | float                | 15
+PT_R03A_PW2                    | float                | 15
+CIP01_PW2                      | float                | 15
+PT_R04A_PW2                    | float                | 15
+FT_R02A_PW2                    | float                | 15
+Level_Break_Tank_PW2           | float                | 15
+FT_R01A_PW2                    | float                | 15
+CS_R02A_PW2                    | float                | 15
+
+
+==================================================
+TABLE: PreTreatmentA
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+TT01A                          | float                | 15
+FE01A                          | float                | 15
+ORPA                           | float                | 15
+HardnessA                      | float                | 15
+
+
+==================================================
+TABLE: PW7Pre
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+HM_KF101                       | float                | 15
+T_KF101                        | float                | 15
+PT_KF102                       | float                | 15
+FE_KF102                       | float                | 15
+FE_KF101                       | float                | 15
+T_KF102                        | float                | 15
+PT_KF103                       | float                | 15
+
+
+==================================================
+TABLE: PW7Loop
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+FE_KF109                       | float                | 15
+PT_KF109                       | float                | 15
+FE_KF108                       | float                | 15
+CE_KF104                       | float                | 15
+PH_KF103                       | float                | 15
+PT_KF110                       | float                | 15
+TT_KF103                       | float                | 15
+TOC_Loop                       | float                | 15
+T_KF103                        | float                | 15
+
+
+==================================================
+TABLE: PW7PWG
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+FE_KF103                       | float                | 15
+FE_KF104                       | float                | 15
+FE_KF105                       | float                | 15
+FE_KF106                       | float                | 15
+FE_KF107                       | float                | 15
+TOC_PWG                        | float                | 15
+PT_KF104                       | float                | 15
+PT_KF105                       | float                | 15
+PT_KF106                       | float                | 15
+PT_KF107                       | float                | 15
+ORP_KF101                      | float                | 15
+CE_KF102                       | float                | 15
+CE_KF103                       | float                | 15
+PH_KF102                       | float                | 15
+
+
+==================================================
+TABLE: PWG_A
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+PT02A                          | float                | 15
+PT03A                          | float                | 15
+PT04A                          | float                | 15
+PT05A                          | float                | 15
+PT06A                          | float                | 15
+PT07A                          | float                | 15
+FE02A                          | float                | 15
+FE03A                          | float                | 15
+FE04A                          | float                | 15
+FE05A                          | float                | 15
+FE06A                          | float                | 15
+CS01A                          | float                | 15
+CS02A                          | float                | 15
+UV1A                           | float                | 15
+UV2A                           | float                | 15
+TOC_ROA                        | float                | 15
+CS03A                          | float                | 15
+PHA                            | float                | 15
+RO_LevelA                      | float                | 15
+
+
+==================================================
+TABLE: LoopingA
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+PT09A                          | float                | 15
+PT10A                          | float                | 15
+CS04A                          | float                | 15
+HeaterA                        | float                | 15
+TOC_LoopA                      | float                | 15
+TT03A                          | float                | 15
+Loop_LevelA                    | float                | 15
+OS01A                          | float                | 15
+OS02A                          | float                | 15
+FE07A_Velocity                 | float                | 15
+
+
+==================================================
+TABLE: PreTreatmentB
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+TT01B                          | float                | 15
+FE01B                          | float                | 15
+ORPB                           | float                | 15
+HardnessB                      | float                | 15
+
+
+==================================================
+TABLE: LoopingB
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+PT09B                          | float                | 15
+PT10B                          | float                | 15
+CS04B                          | float                | 15
+HeaterB                        | float                | 15
+TOC_LoopB                      | float                | 15
+TT03B                          | float                | 15
+Loop_LevelB                    | float                | 15
+OS01B                          | float                | 15
+OS02B                          | float                | 15
+FE07B_Velocity                 | float                | 15
+
+
+==================================================
+TABLE: PWG_B
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+PT02B                          | float                | 15
+PT03B                          | float                | 15
+PT04B                          | float                | 15
+PT05B                          | float                | 15
+PT06B                          | float                | 15
+PT07B                          | float                | 15
+FE02B                          | float                | 15
+FE03B                          | float                | 15
+FE04B                          | float                | 15
+FE05B                          | float                | 15
+FE06B                          | float                | 15
+CS01B                          | float                | 15
+CS02B                          | float                | 15
+UV1B                           | float                | 15
+UV2B                           | float                | 15
+TOC_ROB                        | float                | 15
+CS03B                          | float                | 15
+PHB                            | float                | 15
+RO_LevelB                      | float                | 15
+
+
+==================================================
+TABLE: PreTreatmentC
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+TT01C                          | float                | 15
+FE01C                          | float                | 15
+ORPC                           | float                | 15
+HardnessC                      | float                | 15
+
+
+==================================================
+TABLE: LoopingC
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+PT09C                          | float                | 15
+PT10C                          | float                | 15
+CS04C                          | float                | 15
+HeaterC                        | float                | 15
+TOC_LoopC                      | float                | 15
+TT03C                          | float                | 15
+Loop_LevelC                    | float                | 15
+OS01C                          | float                | 15
+OS02C                          | float                | 15
+FE07C_Velocity                 | float                | 15
+
+
+==================================================
+TABLE: PWG_C
+==================================================
+COLUMN_NAME                    | TYPE_NAME            | PRECISION
+----------------------------------------------------------------------
+DateTime                       | datetime             | 23
+PT02C                          | float                | 15
+PT03C                          | float                | 15
+PT04C                          | float                | 15
+PT05C                          | float                | 15
+PT06C                          | float                | 15
+PT07C                          | float                | 15
+FE02C                          | float                | 15
+FE03C                          | float                | 15
+FE04C                          | float                | 15
+FE05C                          | float                | 15
+FE06C                          | float                | 15
+CS01C                          | float                | 15
+CS02C                          | float                | 15
+UV1C                           | float                | 15
+UV2C                           | float                | 15
+TOC_ROC                        | float                | 15
+CS03C                          | float                | 15
+PHC                            | float                | 15
+RO_LevelC                      | float                | 15
+
+

@@ -1,0 +1,40 @@
+{% extends 'layout.html' %}
+
+{% block title %}WTP Report Generator{% endblock %}
+
+{% block content %}
+    <h1>WTP Report Generator</h1>
+    <p>Please select a system and date range to generate a report.</p>
+
+    <form action="/wtp/report" method="POST">
+        <div class="mb-3">
+            <label for="pw_unit" class="form-label">1. Select Purified Water (PW) Unit</label>
+            <select class="form-select" id="pw_unit" name="pw_unit" required>
+                {% for unit in pw_units %}
+                    <option value="{{ unit }}">{{ unit }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label for="sub_system" class="form-label">2. Select Sub-System</label>
+            <select class="form-select" id="sub_system" name="sub_system" required>
+                <option value="Looping">Looping</option>
+                <option value="PWG">PWG (RO/EDI)</option>
+            </select>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col">
+                <label for="start_date" class="form-label">3. Start Date</label>
+                <input type="datetime-local" class="form-control" id="start_date" name="start_date" required>
+            </div>
+            <div class="col">
+                <label for="end_date" class="form-label">4. End Date</label>
+                <input type="datetime-local" class="form-control" id="end_date" name="end_date" required>
+            </div>
+        </div>
+
+      <button type="submit" class="btn btn-primary">Generate Report</button>
+    </form>
+{% endblock %}

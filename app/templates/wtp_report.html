@@ -1,0 +1,44 @@
+{% extends 'layout.html' %}
+
+{% block title %}WTP Report for {{ pw_unit }}{% endblock %}
+
+{% block content %}
+    <div class="d-flex justify-content-between align-items-center">
+        <h1>WTP Performance Report</h1>
+        <a href="/wtp" class="btn btn-secondary">New Report</a>
+    </div>
+    <h2>Unit: <span class="text-primary">{{ pw_unit }}</span> | System: <span class="text-primary">{{ sub_system }}</span></h2>
+    <hr>
+
+    <!-- Section 1: Executive Summary -->
+    <h3>Executive Summary</h3>
+    <p>Key statistics for the selected period.</p>
+    {% if analysis_table %}
+        {{ analysis_table | safe }}
+    {% else %}
+        <div class="alert alert-info">Analysis could not be generated.</div>
+    {% endif %}
+    
+    <hr class="my-4">
+
+    <!-- Section 2: Process Trend Graph -->
+    <h3>Process Trend</h3>
+    <p>Interactive graph of key parameters.</p>
+    {% if graph_html %}
+        {{ graph_html | safe }}
+    {% else %}
+         <div class="alert alert-info">Graph could not be generated.</div>
+    {% endif %}
+
+    <hr class="my-4">
+
+    <!-- Section 3: Full Engineering Data -->
+    <h3>Engineering Deep-Dive Data</h3>
+    <p>The complete raw data for the selected period.</p>
+    {% if data_table %}
+        {{ data_table | safe }}
+    {% else %}
+        <div class="alert alert-warning">No data found for the selected criteria.</div>
+    {% endif %}
+
+{% endblock %}
